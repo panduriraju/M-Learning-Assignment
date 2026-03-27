@@ -1,7 +1,5 @@
 # How Kernel Choice Changes SVM Decision Boundaries
 
-**MLNN Tutorial — University of Hertfordshire 2025**
-
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Python 3.8+](https://img.shields.io/badge/Python-3.8+-blue.svg)](https://www.python.org/)
 [![scikit-learn](https://img.shields.io/badge/scikit--learn-1.x-orange.svg)](https://scikit-learn.org/)
@@ -10,11 +8,11 @@
 
 ## Overview
 
-This tutorial demonstrates how kernel choice fundamentally changes the shape of an SVM decision boundary — from a straight line, to a perfect circle, to any smooth manifold in infinite dimensions.
+This tutorial demonstrates how kernel choice fundamentally changes the shape of an SVM decision boundary from a straight line, to a perfect circle, to any smooth manifold in infinite dimensions.
 
-**Technique:** Support Vector Machines — Kernel Functions  
+**Technique:** Support Vector Machines Kernel Functions  
 **Dataset:** Wisconsin Diagnostic Breast Cancer (569 samples, 30 features)  
-**Difficulty:** Advanced — includes beyond-course content (composite kernels, kernel alignment)
+**Difficulty:** Advanced includes beyond-course content (composite kernels, kernel alignment)
 
 ---
 
@@ -22,11 +20,11 @@ This tutorial demonstrates how kernel choice fundamentally changes the shape of 
 
 - The SVM dual formulation and why dot products are the key
 - The four standard kernels: Linear, Polynomial, RBF, Sigmoid
-- **The kernel trick** — why RBF operates in ℝ^∞ but costs only O(d)
-- **Mercer's theorem** — what makes a function a valid kernel
+- **The kernel trick** why RBF operates in ℝ^∞ but costs only O(d)
+- **Mercer's theorem** what makes a function a valid kernel
 - How **C** and **γ** control the bias-variance tradeoff
 - How to build **composite kernels** using the sum and product rules
-- **Kernel alignment** — fast screening before expensive grid search
+- **Kernel alignment** fast screening before expensive grid search
 - Real-world results on the Wisconsin Breast Cancer dataset
 
 ---
@@ -109,11 +107,11 @@ All figures use the **Okabe-Ito colourblind-safe palette** with both colour and 
 
 | Figure | Description |
 |--------|-------------|
-| Fig 1 | Same dataset, four kernels — decision boundaries compared |
-| Fig 2 | The kernel trick — from ℝ² to ℝ^∞ without computing φ |
+| Fig 1 | Same dataset, four kernels decision boundaries compared |
+| Fig 2 | The kernel trick from ℝ² to ℝ^∞ without computing φ |
 | Fig 3 | Effect of C and γ hyperparameters on moons dataset |
 | Fig 4 | Wisconsin Breast Cancer: accuracy comparison + C sensitivity |
-| Fig 5 | Kernel selection flowchart — practical decision guide |
+| Fig 5 | Kernel selection flowchart practical decision guide |
 
 ---
 
@@ -150,10 +148,7 @@ This tutorial has been designed with accessibility in mind:
 
 ## Licence
 
-This project is licensed under the **MIT Licence** — see [LICENSE](LICENSE) for full terms.
-
-You are free to use, copy, modify, and distribute this tutorial and code for any purpose, including commercial use, with attribution.
+This project is licensed under the **MIT Licence** see [LICENSE](LICENSE) for full terms.
 
 ---
 
-*University of Hertfordshire · MLNN Assignment 2025*
